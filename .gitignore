@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment & Secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Build Outputs & TypeScript Cache
+dist/
+dist-ssr/
+build/
+out/
+.vite/
+dev-dist/
+*.tsbuildinfo
+.eslintcache
+
+# Tests & Coverage
+coverage/
+playwright-report/
+test-results/
+
+# Logs
+/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local PGlite Database, Backups & Uploads
+/data/
+data/pglite/
+pglite_data/
+**/pglite/
+*.owner.pid
+/backups/
+/uploads/
+*.db
+*.sqlite
+*.sqlite3
+
+# Docker Local Overrides
+docker-compose.override.yml
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
